@@ -1,8 +1,15 @@
 # loveElysia 下载站
 
-| 按平台查找 | 内容 | 入口 |
-| --- | --- | --- |
-| **飞牛 fnOS 应用** | GyroView 全景素材查看器 | [应用目录](fnos-apps/) · [直接下载 v1.0.1 FPK](https://github.com/loveElysia123456/Android-FNOS-Packages/releases/download/gyroview-v1.0.1/gyroview-fnos-v1.0.1.fpk) |
-| **Android Magisk 模块** | [小米13 PRO HMB模块](android-magisk/%E5%B0%8F%E7%B1%B313%20PRO%20HMB%E6%A8%A1%E5%9D%97/) | [模块目录](android-magisk/) |
+按设备进入项目，查看安装要求、下载和历史版本。
 
-[查看所有发布版本](https://github.com/loveElysia123456/Android-FNOS-Packages/releases)
+## Android Magisk 模块
+
+小米 13 Pro 国产替换屏 HBM 亮度限幅。提供 LSPosed 版与独立版。
+
+**[进入安卓项目](android-magisk/README.md)**
+
+## 飞牛 fnOS 应用
+
+GyroView 全景素材查看器，在浏览器查看 NAS 上的影石 INSV 原片和 LRV 预览。
+
+**[进入飞牛项目](fnos-apps/README.md)** · [直接下载最新版 FPK](https://github.com/loveElysia123456/Android-FNOS-Packages/releases/download/gyroview-v1.0.1/gyroview-fnos-v1.0.1.fpk)
