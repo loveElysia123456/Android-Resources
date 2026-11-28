@@ -1,15 +1,14 @@
-# loveElysia 下载站
+# Android Resources
 
-按设备进入项目，查看安装要求、下载和历史版本。
+自制安卓资源，涵盖模块、应用与实用工具。
 
-## Android Magisk 模块
+## 小米 13 Pro · HBM 亮度限幅
 
-小米 13 Pro 国产替换屏 HBM 亮度限幅。提供 LSPosed 版与独立版。
+用于小米 13 Pro（nuwa）国产替换屏。
 
-**[进入安卓项目](android-magisk/README.md)**
+| 版本 | 适用场景 | 下载 |
+| --- | --- | --- |
+| v0.2-fix | 使用 LSPosed，限制强光下的自动亮度 | [模块 ZIP、管理 APK、源码](https://github.com/loveElysia123456/Android-Resources/releases/tag/nuwa-hbm-cap-v0.2-fix) |
+| v0.2NOLSP-fix | 无需 LSPosed，设置全局亮度上限 | [模块 ZIP、源码](https://github.com/loveElysia123456/Android-Resources/releases/tag/nuwa-hbm-cap-v0.2nolsp-fix) |
 
-## 飞牛 fnOS 应用
-
-GyroView 全景素材查看器，在浏览器查看 NAS 上的影石 INSV 原片和 LRV 预览。
-
-**[进入飞牛项目](fnos-apps/README.md)** · [直接下载最新版 FPK](https://github.com/loveElysia123456/Android-FNOS-Packages/releases/download/gyroview-v1.0.1/gyroview-fnos-v1.0.1.fpk)
+[安装说明与历史版本](android-magisk/%E5%B0%8F%E7%B1%B313%20PRO%20HMB%E6%A8%A1%E5%9D%97/README.md)
